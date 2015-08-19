@@ -1,0 +1,9 @@
+Welcome to the ViewYourData wiki!
+
+In this wiki I show How it's works.
+
+* Parse Manager
+* Presentation Manager
+* KML Manager
+
+And How to create new Parse for another file type and How to create new Presentation.
