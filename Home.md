@@ -7,3 +7,7 @@ In this wiki I show How it's works.
 * KML Manager
 
 And How to create new Parse for another file type and How to create new Presentation.
+
+Example how to create a layer:
+
+[Video](https://www.youtube.com/watch?v=xIoJTmXL_2g&feature=youtu.be)
