@@ -1,0 +1,5 @@
+# KML Manager
+KML Manager is a django app for manage the kml and connect to the Liquid Galaxy, for do it has a simple model named [KML](https://github.com/LiquidGalaxyLAB/ViewYourData/blob/master/VYD_Project/kmls_management/models.py) and with it manage all of the kmls or kmz imported or created by the VYD.
+
+For send the kml to the galaxy it rewrite the kml.txt allowed in /var/www/html of the mater of galaxies, for do it use scp for copy the kml.txt created by the kml that has the visibility true "[syncKmlsToGalaxy](https://github.com/LiquidGalaxyLAB/ViewYourData/blob/master/VYD_Project/kmls_management/views.py)" is the function that does this.
+The kml.txt has the url of the file allowed in the server of the VYD project, the ["syncKmlsFile"](https://github.com/LiquidGalaxyLAB/ViewYourData/blob/master/VYD_Project/kmls_management/views.py) function creates this.
