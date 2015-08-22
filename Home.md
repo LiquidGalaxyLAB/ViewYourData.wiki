@@ -2,7 +2,7 @@ Welcome to the ViewYourData wiki!
 
 In this wiki I show How it's works.
 
-* Parse Manager
+* [Parse Manager](https://github.com/LiquidGalaxyLAB/ViewYourData/wiki/Parse-Manager)
 * Presentation Manager
 * KML Manager
 
